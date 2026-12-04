@@ -1,0 +1,10 @@
+# kredensial Pentaho (yang asli jangan di-commit)
+kettle.properties
+# log dan file sementara
+*.log
+*.tmp
+*~
+*.swp
+# file sistem
+.DS_Store
+Thumbs.db
