@@ -1,7 +1,6 @@
 provinsi,kabkot,indikator
 PAPUA BARAT,Sorong Selatan,uhh
 PAPUA BARAT,Sorong,uhh
-PAPUA BARAT,Sorong Selatan,ipm
 PAPUA BARAT,Raja Ampat,uhh
 PAPUA BARAT,Tambrauw,uhh
 PAPUA BARAT,Maybrat,uhh
@@ -26,31 +25,6 @@ PAPUA,Puncak,uhh
 PAPUA,Dogiyai,uhh
 PAPUA,Intan Jaya,uhh
 PAPUA,Deiyai,uhh
-PAPUA BARAT,Sorong,ipm
-PAPUA BARAT,Raja Ampat,ipm
-PAPUA BARAT,Tambrauw,ipm
-PAPUA BARAT,Maybrat,ipm
-PAPUA BARAT,Kota Sorong,ipm
-PAPUA,Merauke,ipm
-PAPUA,Jayawijaya,ipm
-PAPUA,Nabire,ipm
-PAPUA,Paniai,ipm
-PAPUA,Puncak Jaya,ipm
-PAPUA,Mimika,ipm
-PAPUA,Boven Digoel,ipm
-PAPUA,Mappi,ipm
-PAPUA,Asmat,ipm
-PAPUA,Yahukimo,ipm
-PAPUA,Pegunungan Bintang,ipm
-PAPUA,Tolikara,ipm
-PAPUA,Nduga,ipm
-PAPUA,Lanny Jaya,ipm
-PAPUA,Mamberamo Tengah,ipm
-PAPUA,Yalimo,ipm
-PAPUA,Puncak,ipm
-PAPUA,Dogiyai,ipm
-PAPUA,Intan Jaya,ipm
-PAPUA,Deiyai,ipm
 PAPUA BARAT,Sorong Selatan,rls
 PAPUA BARAT,Sorong,rls
 PAPUA BARAT,Raja Ampat,rls
@@ -77,3 +51,29 @@ PAPUA,Puncak,rls
 PAPUA,Dogiyai,rls
 PAPUA,Intan Jaya,rls
 PAPUA,Deiyai,rls
+PAPUA BARAT,Sorong Selatan,ipm
+PAPUA BARAT,Sorong,ipm
+PAPUA BARAT,Raja Ampat,ipm
+PAPUA BARAT,Tambrauw,ipm
+PAPUA BARAT,Maybrat,ipm
+PAPUA BARAT,Kota Sorong,ipm
+PAPUA,Merauke,ipm
+PAPUA,Jayawijaya,ipm
+PAPUA,Nabire,ipm
+PAPUA,Paniai,ipm
+PAPUA,Puncak Jaya,ipm
+PAPUA,Mimika,ipm
+PAPUA,Boven Digoel,ipm
+PAPUA,Mappi,ipm
+PAPUA,Asmat,ipm
+PAPUA,Yahukimo,ipm
+PAPUA,Pegunungan Bintang,ipm
+PAPUA,Tolikara,ipm
+PAPUA,Nduga,ipm
+PAPUA,Lanny Jaya,ipm
+PAPUA,Mamberamo Tengah,ipm
+PAPUA,Yalimo,ipm
+PAPUA,Puncak,ipm
+PAPUA,Dogiyai,ipm
+PAPUA,Intan Jaya,ipm
+PAPUA,Deiyai,ipm
