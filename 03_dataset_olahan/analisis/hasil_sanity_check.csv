@@ -1,0 +1,10 @@
+pemeriksaan,target,hasil,lulus
+Baris dm_kabkot,514,514,Y
+kabkot_key unik,0 duplikat,0,Y
+Kab/kota tanpa Papua,472,472,Y
+Baris dm_provinsi,38,38,Y
+Provinsi tanpa Papua,32,32,Y
+Nilai kosong di kolom analisis dm_kabkot,0,0,Y
+Nilai kosong di kolom analisis dm_provinsi,0,0,Y
+Jumlah est_penduduk_miskin per provinsi sama dengan dm_provinsi,selisih maks < 1,0,Y
+Total penduduk dm_kabkot,287198383,287198383,Y

@@ -1,0 +1,71 @@
+cakupan,peringkat_p0,provinsi,kelompok_wilayah,jumlah_kabkot,p0_resmi_persen,p0_tertimbang_persen,p0_min_kabkot,p0_median_kabkot,p0_max_kabkot,rentang_p0_pp,p0_std_kabkot,selisih_tertimbang_vs_resmi_pp,catatan
+dengan_papua,1,PAPUA PEGUNUNGAN,Papua,8,30.03,29.8696,25.87,29.845,32.89,7.02,2.2977,-0.16040000000000276,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,2,PAPUA TENGAH,Papua,8,28.9,29.3545,13.7,35.885,39.21,25.51,8.3745,0.454500000000003,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,3,PAPUA BARAT,Papua,7,20.66,20.9982,13.83,25.34,30.88,17.05,5.6865,0.3382000000000005,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,4,PAPUA SELATAN,Papua,4,19.71,20.1293,11.31,25.21,28.47,17.16,7.0118,0.4192999999999998,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,5,PAPUA,Papua,9,19.16,18.5554,12.03,25.73,42.56,30.53,10.2034,-0.6046000000000014,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,6,NUSA TENGGARA TIMUR,Bali dan Nusa Tenggara,22,18.6,18.4609,7.57,20.245,29.23,21.66,6.2617,-0.13910000000000267,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,7,PAPUA BARAT DAYA,Papua,6,17.95,18.4827,13.55,21.38,29.0,15.45,6.1409,0.532700000000002,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,8,MALUKU,Maluku,11,15.38,16.8588,4.34,20.9,27.65,23.31,5.877,1.478799999999998,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,9,GORONTALO,Sulawesi,6,13.24,13.3668,5.31,15.065,16.37,11.06,3.7881,0.12679999999999936,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,10,ACEH,Sumatera,23,12.33,12.3847,5.45,12.75,17.07,11.62,3.095,0.054700000000000415,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,11,BENGKULU,Sumatera,10,12.08,12.0751,9.74,11.045,15.98,6.24,2.5103,-0.004899999999999238,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,12,NUSA TENGGARA BARAT,Bali dan Nusa Tenggara,10,11.78,11.9722,7.15,11.47,20.74,13.59,3.5707,0.19220000000000148,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,13,SULAWESI TENGAH,Sulawesi,13,10.92,10.9029,5.26,12.2,14.67,9.41,2.7578,-0.017099999999999227,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,14,SULAWESI TENGGARA,Sulawesi,17,10.54,10.8011,4.18,12.78,14.42,10.24,2.5764,0.2611000000000008,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,15,SULAWESI BARAT,Sulawesi,6,10.41,10.5663,4.96,10.1,14.02,9.06,3.6656,0.15629999999999988,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,16,DI YOGYAKARTA,Jawa,5,10.23,10.366,6.14,11.54,14.53,8.39,3.5764,0.13599999999999923,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,17,SUMATERA SELATAN,Sumatera,17,10.15,10.1497,7.7,9.97,15.25,7.55,1.9217,-0.0003000000000010772,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,18,LAMPUNG,Sumatera,15,10.0,10.0096,5.92,9.59,15.78,9.86,2.6624,0.009600000000000719,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,19,JAWA TIMUR,Jawa,38,9.5,9.5448,2.86,8.825,20.61,17.75,4.1507,0.044800000000000395,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,20,JAWA TENGAH,Jawa,35,9.48,9.6227,3.8,8.71,14.15,10.35,2.7811,0.1426999999999996,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,21,SULAWESI SELATAN,Sulawesi,24,7.6,7.7226,4.43,7.84,11.6,7.17,2.247,0.12260000000000026,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,22,SUMATERA UTARA,Sumatera,33,7.36,7.5245,3.11,7.47,22.47,19.36,4.1699,0.16449999999999942,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,23,JAMBI,Sumatera,11,7.19,7.2451,3.23,7.69,9.96,6.73,2.0881,0.05509999999999948,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,24,JAWA BARAT,Jawa,27,7.02,7.2691,2.31,7.87,11.02,8.71,2.4531,0.24910000000000032,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,25,SULAWESI UTARA,Sulawesi,15,6.71,6.7479,4.86,6.98,10.91,6.05,2.0211,0.0378999999999996,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,26,RIAU,Sumatera,12,6.16,6.183,3.08,6.185,20.51,17.43,4.3692,0.022999999999999687,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,26,KALIMANTAN BARAT,Kalimantan,14,6.16,6.1859,3.99,6.1,10.51,6.52,2.0559,0.025900000000000034,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,28,MALUKU UTARA,Maluku,10,5.81,5.8844,3.34,6.585,10.54,7.2,2.1951,0.07440000000000069,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,29,BANTEN,Jawa,8,5.63,5.7602,2.39,5.35,8.51,6.12,1.9799,0.13020000000000032,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,30,KALIMANTAN UTARA,Kalimantan,5,5.54,5.6258,4.56,5.27,7.26,2.7,0.9222,0.08579999999999988,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,31,SUMATERA BARAT,Sumatera,19,5.35,5.3748,2.72,5.15,13.22,10.5,2.2028,0.024799999999999933,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,32,KALIMANTAN TENGAH,Kalimantan,14,5.19,5.1586,3.33,5.39,6.72,3.39,0.9691,-0.03140000000000054,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,33,KALIMANTAN TIMUR,Kalimantan,10,5.17,5.2483,1.97,6.25,10.09,8.12,2.5776,0.07830000000000048,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,34,KEPULAUAN BANGKA BELITUNG,Sumatera,7,5.0,5.0135,2.92,4.71,6.7,3.78,1.3621,0.013499999999999623,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,35,KEPULAUAN RIAU,Sumatera,7,4.44,4.6206,3.81,5.16,9.12,5.31,1.5904,0.1805999999999992,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,36,DKI JAKARTA,Jawa,6,4.28,4.2909,3.23,4.32,12.37,9.14,3.1165,0.010899999999999466,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,37,KALIMANTAN SELATAN,Kalimantan,13,3.84,3.8378,2.74,4.31,5.03,2.29,0.8127,-0.0021999999999997577,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+dengan_papua,38,BALI,Bali dan Nusa Tenggara,9,3.72,4.0237,1.9,4.33,6.4,4.5,1.3705,0.30369999999999964,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,1,NUSA TENGGARA TIMUR,Bali dan Nusa Tenggara,22,18.6,18.4609,7.57,20.245,29.23,21.66,6.2617,-0.13910000000000267,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,2,MALUKU,Maluku,11,15.38,16.8588,4.34,20.9,27.65,23.31,5.877,1.478799999999998,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,3,GORONTALO,Sulawesi,6,13.24,13.3668,5.31,15.065,16.37,11.06,3.7881,0.12679999999999936,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,4,ACEH,Sumatera,23,12.33,12.3847,5.45,12.75,17.07,11.62,3.095,0.054700000000000415,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,5,BENGKULU,Sumatera,10,12.08,12.0751,9.74,11.045,15.98,6.24,2.5103,-0.004899999999999238,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,6,NUSA TENGGARA BARAT,Bali dan Nusa Tenggara,10,11.78,11.9722,7.15,11.47,20.74,13.59,3.5707,0.19220000000000148,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,7,SULAWESI TENGAH,Sulawesi,13,10.92,10.9029,5.26,12.2,14.67,9.41,2.7578,-0.017099999999999227,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,8,SULAWESI TENGGARA,Sulawesi,17,10.54,10.8011,4.18,12.78,14.42,10.24,2.5764,0.2611000000000008,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,9,SULAWESI BARAT,Sulawesi,6,10.41,10.5663,4.96,10.1,14.02,9.06,3.6656,0.15629999999999988,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,10,DI YOGYAKARTA,Jawa,5,10.23,10.366,6.14,11.54,14.53,8.39,3.5764,0.13599999999999923,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,11,SUMATERA SELATAN,Sumatera,17,10.15,10.1497,7.7,9.97,15.25,7.55,1.9217,-0.0003000000000010772,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,12,LAMPUNG,Sumatera,15,10.0,10.0096,5.92,9.59,15.78,9.86,2.6624,0.009600000000000719,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,13,JAWA TIMUR,Jawa,38,9.5,9.5448,2.86,8.825,20.61,17.75,4.1507,0.044800000000000395,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,14,JAWA TENGAH,Jawa,35,9.48,9.6227,3.8,8.71,14.15,10.35,2.7811,0.1426999999999996,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,15,SULAWESI SELATAN,Sulawesi,24,7.6,7.7226,4.43,7.84,11.6,7.17,2.247,0.12260000000000026,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,16,SUMATERA UTARA,Sumatera,33,7.36,7.5245,3.11,7.47,22.47,19.36,4.1699,0.16449999999999942,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,17,JAMBI,Sumatera,11,7.19,7.2451,3.23,7.69,9.96,6.73,2.0881,0.05509999999999948,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,18,JAWA BARAT,Jawa,27,7.02,7.2691,2.31,7.87,11.02,8.71,2.4531,0.24910000000000032,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,19,SULAWESI UTARA,Sulawesi,15,6.71,6.7479,4.86,6.98,10.91,6.05,2.0211,0.0378999999999996,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,20,RIAU,Sumatera,12,6.16,6.183,3.08,6.185,20.51,17.43,4.3692,0.022999999999999687,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,20,KALIMANTAN BARAT,Kalimantan,14,6.16,6.1859,3.99,6.1,10.51,6.52,2.0559,0.025900000000000034,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,22,MALUKU UTARA,Maluku,10,5.81,5.8844,3.34,6.585,10.54,7.2,2.1951,0.07440000000000069,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,23,BANTEN,Jawa,8,5.63,5.7602,2.39,5.35,8.51,6.12,1.9799,0.13020000000000032,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,24,KALIMANTAN UTARA,Kalimantan,5,5.54,5.6258,4.56,5.27,7.26,2.7,0.9222,0.08579999999999988,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,25,SUMATERA BARAT,Sumatera,19,5.35,5.3748,2.72,5.15,13.22,10.5,2.2028,0.024799999999999933,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,26,KALIMANTAN TENGAH,Kalimantan,14,5.19,5.1586,3.33,5.39,6.72,3.39,0.9691,-0.03140000000000054,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,27,KALIMANTAN TIMUR,Kalimantan,10,5.17,5.2483,1.97,6.25,10.09,8.12,2.5776,0.07830000000000048,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,28,KEPULAUAN BANGKA BELITUNG,Sumatera,7,5.0,5.0135,2.92,4.71,6.7,3.78,1.3621,0.013499999999999623,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,29,KEPULAUAN RIAU,Sumatera,7,4.44,4.6206,3.81,5.16,9.12,5.31,1.5904,0.1805999999999992,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,30,DKI JAKARTA,Jawa,6,4.28,4.2909,3.23,4.32,12.37,9.14,3.1165,0.010899999999999466,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,31,KALIMANTAN SELATAN,Kalimantan,13,3.84,3.8378,2.74,4.31,5.03,2.29,0.8127,-0.0021999999999997577,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
+tanpa_papua,32,BALI,Bali dan Nusa Tenggara,9,3.72,4.0237,1.9,4.33,6.4,4.5,1.3705,0.30369999999999964,P0 tahun 2025. Peringkat dihitung ulang di tiap versi.
