@@ -1,0 +1,3 @@
+cakupan,variabel_x,variabel_y,n,spearman,p_spearman,pearson,p_pearson,catatan
+dengan_papua,rls_2026,p0_persen,514,-0.39896223953017595,4.6450521486443895e-21,-0.525669745879702,7.358391383209568e-38,"P0 tahun 2025; RLS, UHH, IPM tahun 2026 (selisih tahun). Korelasi bukan sebab akibat dan bisa dua arah."
+tanpa_papua,rls_2026,p0_persen,472,-0.37736004357892794,2.0201259958801177e-17,-0.38377205870368847,5.197683181974097e-18,"P0 tahun 2025; RLS, UHH, IPM tahun 2026 (selisih tahun). Korelasi bukan sebab akibat dan bisa dua arah."
