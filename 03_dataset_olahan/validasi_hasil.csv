@@ -1,0 +1,21 @@
+nomor,pemeriksaan,target,hasil,lulus
+01,Baris stg_penduduk_kabkot,540,540,Y
+02,Baris stg_kemiskinan_kabkot,514,514,Y
+03,Baris dm_kabkot,514,"514 baris, 514 kunci unik",Y
+04,log_dibuang_penduduk,"26 baris, semua PAPUA atau PAPUA BARAT","26 baris, 26 dari PAPUA atau PAPUA BARAT",Y
+05,log_tidak_cocok_kemiskinan,0 baris,0,Y
+06,Total penduduk dm_kabkot,287198383,287198383,Y
+07,"Penduduk PAPUA, PAPUA BARAT, PAPUA BARAT DAYA",1086454 / 596461 / 645544,1086454 / 596461 / 645544,Y
+08,jenis_wilayah,416 Kabupaten / 98 Kota,416 Kabupaten / 98 Kota,Y
+09,dm_provinsi: baris dan nama provinsi unik,"38 baris, 38 nama unik","38 baris, 38 nama unik",Y
+10,"PDRB, TPT, dan luas terisi di dm_provinsi",38 provinsi per tabel,"PDRB 38, TPT 38, luas 38",Y
+11,Jumlah luas 38 provinsi (km2),"1890179.83 (nasional 1890179.78, toleransi 0.1)",1890179.83,Y
+12,Kolom kosong yang sah di dm_provinsi,hanya jumlah_pulau Papua Pegunungan,"kosong di kolom lain 0, kosong di jumlah_pulau 1 (Papua Pegunungan 1)",Y
+13,Jumlah kab/kota di dm_provinsi,514,514,Y
+14,p0_tertimbang_persen dibanding p0_resmi_persen,selisih dicatat per provinsi (tanpa target),selisih terbesar 1.48 poin persentase pada 38 provinsi,Y
+15,Baris stg_sdm_kabkot,514,514,Y
+16,log_dibuang_sdm,"78 baris: PAPUA 60, PAPUA BARAT 18","78 baris: PAPUA 60, PAPUA BARAT 18",Y
+17,log_tanpa_sdm dan log_sdm_tidak_cocok (jumlah baris kedua file),masing-masing 0 baris,0,Y
+18,Nilai SDM provinsi di dm_provinsi,"38 baris, tanpa kosong","38 baris, terisi RLS 38, UHH 38, IPM 38",Y
+19,"rls_2026, uhh_2026, ipm_2026 terisi di dm_kabkot","514 per kolom, tanpa kosong dan tanpa tanda minus","RLS 514, UHH 514, IPM 514",Y
+20,Rentang nilai kab/kota (bandingkan dengan nasional di ref_nasional),"dicatat, tanpa target",RLS 2.29 sampai 13.45 / UHH 64.03 sampai 79.13 / IPM 41.11 sampai 90.28,Y

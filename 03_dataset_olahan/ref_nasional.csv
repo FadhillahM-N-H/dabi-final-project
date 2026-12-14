@@ -1,0 +1,11 @@
+indikator,nilai,satuan,tahun,sumber
+luas_km2,1890179.78,km2,2025,"BPS, Luas Daerah dan Jumlah Pulau menurut Provinsi"
+jumlah_pulau,17380,pulau,2025,"BPS, Luas Daerah dan Jumlah Pulau menurut Provinsi"
+tpt_februari_2026,4.68,persen,2026,"BPS, Tingkat Pengangguran Terbuka menurut Provinsi"
+tpt_agustus_2026,4.75,persen,2026,"BPS, Tingkat Pengangguran Terbuka menurut Provinsi"
+penduduk_total,287198383,orang,2026,"BPS, Jumlah Penduduk menurut Kabupaten/Kota dan Kelompok Umur"
+ipm,76.59,indeks,2026,"BPS, Indeks Pembangunan Manusia (metode baru, Long Form SP2020)"
+rls,9.16,tahun,2026,"BPS, Rata-rata Lama Sekolah (metode baru)"
+uhh,74.68,tahun,2026,"BPS, Umur Harapan Hidup saat Lahir (metode baru, Long Form SP2020)"
+pdrb_pk_adhb_ribu_rp,83747.73,ribu rupiah,2025 (sementara),"BPS, Seri 2010 PDRB per Kapita"
+pdrb_pk_adhk_ribu_rp,47744.98,ribu rupiah,2025 (sementara),"BPS, Seri 2010 PDRB per Kapita"
