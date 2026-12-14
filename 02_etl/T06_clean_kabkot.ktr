@@ -549,7 +549,7 @@
     <hop>
       <from>Kolom turunan</from>
       <to>Nama kolom kamus</to>
-      <enabled>N</enabled>
+      <enabled>Y</enabled>
     </hop>
     <hop>
       <from>Nama kolom kamus</from>

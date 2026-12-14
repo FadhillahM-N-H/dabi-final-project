@@ -559,7 +559,7 @@
     <hop>
       <from>Join luas</from>
       <to>Join kelompok wilayah</to>
-      <enabled>N</enabled>
+      <enabled>Y</enabled>
     </hop>
     <hop>
       <from>Sort kelompok wilayah</from>
@@ -574,7 +574,7 @@
     <hop>
       <from>Kolom turunan</from>
       <to>Urutan kolom kamus</to>
-      <enabled>N</enabled>
+      <enabled>Y</enabled>
     </hop>
     <hop>
       <from>Urutan kolom kamus</from>
